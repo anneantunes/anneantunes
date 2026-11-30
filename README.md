@@ -1,6 +1,7 @@
 # Olá, eu sou a Anne Antunes
 
 **Gestão de Projetos | Implantação de ERP | Transformação Digital | IA para Negócios**
+
 📍 Minas Gerais, Brasil · Aberta a oportunidades remotas ou híbridas em MG
 🔗 [LinkedIn](https://www.linkedin.com/in/anne-antunes)
 
