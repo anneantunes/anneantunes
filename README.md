@@ -1,39 +1,34 @@
-# Olá, eu sou a Anne 👋
+# Olá, eu sou a Anne Antunes
 
-**Gerente de Projetos | Analista de Negócios | Transformação Digital | Dados e IA**
+**Gestão de Projetos | Implantação de ERP | Transformação Digital | IA para Negócios**
+📍 Minas Gerais, Brasil · Aberta a oportunidades remotas ou híbridas em MG
+🔗 [LinkedIn](https://www.linkedin.com/in/anne-antunes)
 
-Tenho mais de 20 anos de experiência atuando na intersecção entre **negócios, tecnologia e gestão de projetos,** com foco em implementação de software, ERP, análise de negócios e transformação digital.
+Gerente de projetos com mais de 20 anos em TI, atuando do levantamento de requisitos
+ao Go-Live e Hypercare, em ambientes de alta criticidade (Telecom, Saúde e Setor Público).
+Hoje conecto essa experiência a Dados e IA aplicada a negócios.
 
-Atualmente, estou ampliando meus conhecimentos em **Dados, Cloud e IA para Negócios**, explorando como a tecnologia e os dados podem apoiar melhores decisões e gerar valor prático para as empresas.
+## Resultados de carreira
+- ERP para provedores de internet com mais de 1 milhão de contratos ativos (UAT, Go-Live, Hypercare)
+- Prontuário eletrônico em 6 dos maiores hospitais do Brasil
+- Projeto público parado há ~5 anos (7% de execução) concluído em 2 anos
 
-### 🔎 Áreas de interesse
+## Certificações e formação em IA
+- Oracle Cloud Infrastructure AI Foundations
+- IA Aplicada a Negócios, Oracle Next Education | Alura
+- Scrum Fundamentals Certified (SFC)
+- Fundamentos de Análise de Dados (Microsoft e LinkedIn)
 
-* Gestão de Projetos e PMO
-* Análise de Negócios
-* Implementação de Software e ERP
-* Transformação Digital
-* Análise de Dados e Business Intelligence
-* Inteligência Artificial para Negócios
-* Cloud
+## Ferramentas
+- **Gestão:** PMBOK, Scrum, Kanban, Jira, MS Project, Planner
+- **Dados:** SQL, PL/SQL, Oracle, Power BI, Power Query
+- **IA e automação:** Claude, ChatGPT, Gemini, Groq, Google Opal, Make
+- **Integração:** APIs, SAP Service Layer, Postman
 
-### 🛠️ Tecnologias e Ferramentas
-
-* Automação: Make
-* IA aplicada: Google Opal, ferramentas de IA generativa
-* Dados: SQL 
-* BI e visualização: Power Query / BI
-* Cloud: Oracle Cloud / OCI
-* Gestão e documentação: GitHub
-
-### 📚 Aprendendo atualmente
-
-* Inteligência Artificial para Negócios
-* Análise de Dados
-* Cloud
-* Oracle Cloud Infrastructure AI
-
-### 📂 Projetos
-
-Este repositório contém projetos práticos focados em **análise de dados, business intelligence, IA e tecnologia aplicada a problemas de negócios**.
-
-Meu objetivo é conectar continuamente **contexto de negócios, dados e tecnologia** para transformar problemas em soluções práticas.
+## Projetos (estudo, dados fictícios)
+| Projeto | O que mostra |
+|---|---|
+| [Taranis Black: IA para Finanças e Operações](link) | Estratégia: AI Canvas, priorização, governança, relatório executivo |
+| [Portal de notícias estratégicas (Google Opal)](link) | Agente de curadoria de notícias |
+| [Agente comercial de propostas (ChatGPT Work)](link) | Geração de propostas com IA |
+| [Automação de e-mails com IA (Make)](link) | Fluxo Excel → Groq → Outlook |
