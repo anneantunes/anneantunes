@@ -1,22 +1,22 @@
 # Olá, eu sou a Anne Antunes
 
-**Gestão de Projetos | Implantação de ERP | Transformação Digital | IA para Negócios**
+**Gerente de Projetos | PMO | Analista de Negócios | Implantação de ERP | IA para Negócios**
 
-📍 Minas Gerais, Brasil · Aberta a oportunidades remotas ou híbridas em MG
+📍 Conselheiro Lafaiete, MG · Aberta a oportunidades remotas ou híbridas em MG
 🔗 [LinkedIn](https://www.linkedin.com/in/anne-antunes)
 
-Gerente de projetos com mais de 20 anos em TI, atuando do levantamento de requisitos
-ao Go-Live e Hypercare, em ambientes de alta criticidade (Telecom, Saúde e Setor Público).
+Gerente de projetos com mais de 20 anos em TI, do levantamento de requisitos ao
+Go-Live e Hypercare, em ambientes de alta criticidade (Telecom, Saúde e Setor Público).
 Hoje conecto essa experiência a Dados e IA aplicada a negócios.
 
 ## Resultados de carreira
-- ERP para provedores de internet com mais de 1 milhão de contratos ativos (UAT, Go-Live, Hypercare)
+- Projetos de evolução de ERP para provedores de internet com mais de 1 milhão de contratos ativos
 - Prontuário eletrônico em 6 dos maiores hospitais do Brasil
-- Projeto público parado há ~5 anos (7% de execução) concluído em 2 anos
+- Obra pública parada há ~5 anos (7% de execução) concluída em 2 anos
 
 ## Certificações e formação em IA
-- Oracle Cloud Infrastructure AI Foundations
-- IA Aplicada a Negócios, Oracle Next Education | Alura
+- Oracle Cloud Infrastructure AI Foundations (OCI)
+- IA Aplicada a Negócios, Oracle Next Education | Alura (em andamento)
 - Scrum Fundamentals Certified (SFC)
 - Fundamentos de Análise de Dados (Microsoft e LinkedIn)
 
@@ -29,7 +29,7 @@ Hoje conecto essa experiência a Dados e IA aplicada a negócios.
 ## Projetos (estudo, dados fictícios)
 | Projeto | O que mostra |
 |---|---|
-| [Taranis Black: IA para Finanças e Operações](link) | Estratégia: AI Canvas, priorização, governança, relatório executivo |
+| [Taranis Black: IA para Finanças e Operações](link) | AI Canvas, priorização, governança de IA e LGPD, relatório executivo |
 | [Portal de notícias estratégicas (Google Opal)](link) | Agente de curadoria de notícias |
 | [Agente comercial de propostas (ChatGPT Work)](link) | Geração de propostas com IA |
 | [Automação de e-mails com IA (Make)](link) | Fluxo Excel → Groq → Outlook |
