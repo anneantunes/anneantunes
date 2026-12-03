@@ -1,35 +1,29 @@
-# Olá, eu sou a Anne Antunes
+# Anne Karoline Antunes de Rezende
 
-**Gerente de Projetos | PMO | Analista de Negócios | Implantação de ERP | IA para Negócios**
+**Gerente de Projetos de TI | PMO | Implantação de ERP | Business Analysis**
+📍 Minas Gerais | Home office ou híbrido
 
-📍 Conselheiro Lafaiete, MG · Aberta a oportunidades remotas ou híbridas em MG
-🔗 [LinkedIn](https://www.linkedin.com/in/anne-antunes)
+## Sobre mim
+Mais de 20 anos em gestão e projetos, cerca de 10 em TI, atuando ponta a ponta:
+discovery, mapeamento AS-IS/TO-BE, planejamento, riscos, UAT, Go-Live e Hypercare.
+Implantação e evolução de ERP para Telecom (operações de mais de 1 milhão de contratos)
+e prontuário eletrônico em 9 hospitais em três países.
 
-Gerente de projetos com mais de 20 anos em TI, do levantamento de requisitos ao
-Go-Live e Hypercare, em ambientes de alta criticidade (Telecom, Saúde e Setor Público).
-Hoje conecto essa experiência a Dados e IA aplicada a negócios.
+Aplico IA como uma camada sobre o que já faço: antes do prompt, vem o discovery.
 
-## Resultados de carreira
-- Projetos de evolução de ERP para provedores de internet com mais de 1 milhão de contratos ativos
-- Prontuário eletrônico em 6 dos maiores hospitais do Brasil
-- Obra pública parada há ~5 anos (7% de execução) concluída em 2 anos
+## Portfólio de projetos (formação, dados fictícios)
+| Projeto | O que mostra | Ferramentas |
+|---|---|---|
+| [taranis-black-ia-financas](link) | Diagnóstico, priorização, governança e LGPD para IA em Finanças e Operações | AI Canvas, SIPOC, Ishikawa, Claude |
+| [automacao-estoque-email-ia](link) | Fluxo automatizado: estoque baixo → rascunho de e-mail | Make, Groq, Excel, Outlook |
+| [portal-noticias-estrategicas](link) | (descrever) | Google Opal |
+| [agente-comercial-propostas](link) | Agente que apoia propostas, com regras e exceções mapeadas | ChatGPT |
 
-## Certificações e formação em IA
-- Oracle Cloud Infrastructure AI Foundations (OCI)
-- IA Aplicada a Negócios, Oracle Next Education | Alura (em andamento)
-- Scrum Fundamentals Certified (SFC)
-- Fundamentos de Análise de Dados (Microsoft e LinkedIn)
+> Todos os projetos usam dados fictícios e foram desenvolvidos durante a formação em IA Aplicada a Negócios (Oracle Next Education | Alura).
 
-## Ferramentas
-- **Gestão:** PMBOK, Scrum, Kanban, Jira, MS Project, Planner
-- **Dados:** SQL, PL/SQL, Oracle, Power BI, Power Query
-- **IA e automação:** Claude, ChatGPT, Gemini, Groq, Google Opal, Make
-- **Integração:** APIs, SAP Service Layer, Postman
+## Competências
+Gestão de Projetos · PMO · Implantação de ERP · Business Analysis · AS-IS/TO-BE ·
+Gestão de Riscos · Governança de IA · LGPD · SQL · Power BI · Make · SAP Service Layer
 
-## Projetos (estudo, dados fictícios)
-| Projeto | O que mostra |
-|---|---|
-| [Taranis Black: IA para Finanças e Operações](link) | AI Canvas, priorização, governança de IA e LGPD, relatório executivo |
-| [Portal de notícias estratégicas (Google Opal)](link) | Agente de curadoria de notícias |
-| [Agente comercial de propostas (ChatGPT Work)](link) | Geração de propostas com IA |
-| [Automação de e-mails com IA (Make)](link) | Fluxo Excel → Groq → Outlook |
+## Contato
+[LinkedIn](https://linkedin.com/in/anne-antunes)
