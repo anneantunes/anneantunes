@@ -14,7 +14,7 @@ Aplico IA como uma camada sobre o que já faço: antes do prompt, vem o discover
 ## Portfólio de projetos (formação, dados fictícios)
 | Projeto | O que mostra | Ferramentas |
 |---|---|---|
-| [taranis-black-ia-financas](link) | Diagnóstico, priorização, governança e LGPD para IA em Finanças e Operações | AI Canvas, SIPOC, Ishikawa, Claude |
+| [taranis-black-ia-financas](https://anneantunes.github.io/taranis-black-ia-financas/) | Diagnóstico, priorização, governança e LGPD para IA em Finanças e Operações | AI Canvas, SIPOC, Ishikawa, Claude |
 | [automacao-estoque-email-ia](link) | Fluxo automatizado: estoque baixo → rascunho de e-mail | Make, Groq, Excel, Outlook |
 | [portal-noticias-estrategicas](link) | (descrever) | Google Opal |
 | [agente-comercial-propostas](link) | Agente que apoia propostas, com regras e exceções mapeadas | ChatGPT |
