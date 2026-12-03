@@ -16,7 +16,7 @@ Aplico IA como uma camada sobre o que já faço: antes do prompt, vem o discover
 |---|---|---|
 | [taranis-black-ia-financas](https://anneantunes.github.io/taranis-black-ia-financas/) | Diagnóstico, priorização, governança e LGPD para IA em Finanças e Operações | AI Canvas, SIPOC, Ishikawa, Claude |
 | [automacao-estoque-email-ia](link) | Fluxo automatizado: estoque baixo → rascunho de e-mail | Make, Groq, Excel, Outlook |
-| [portal-noticias-estrategicas](link) | (descrever) | Google Opal |
+| [portal-noticias-estrategicas](link) |  | Google Opal |
 | [agente-comercial-propostas](link) | Agente que apoia propostas, com regras e exceções mapeadas | ChatGPT |
 
 > Todos os projetos usam dados fictícios e foram desenvolvidos durante a formação em IA Aplicada a Negócios (Oracle Next Education | Alura).
